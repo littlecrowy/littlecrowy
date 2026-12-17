@@ -1,4 +1,4 @@
-## Hi there, I'm Daokai Huang (小乌鸦) 👋
+## Hi there, I'm Daokai Huang👋
 
 - 🎓 Incoming **Master of Science in Computer Science (MSCS)** student at **Georgia Institute of Technology** *(Jan. 2027)*
 - 🎓 **B.S. in Computer Science** *(3.96 / 4.00 GPA)*
